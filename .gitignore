@@ -1,0 +1,10 @@
+# large originals / archives (GitHub limit is 100 MB per file)
+Archive.zip
+*.zip
+assets/models/_original/
+
+# local tooling
+.playwright-mcp/
+.remember/
+.DS_Store
+__pycache__/

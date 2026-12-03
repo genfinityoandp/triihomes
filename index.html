@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aara Bed — Trii Homes | Solid Wood Beds, Side Tables & Living Furniture</title>
+  <meta name="description" content="Trii Homes makes ready-to-assemble solid wood beds, bedside tables and living furniture. Flat-packed, delivered free, built in about 25 minutes.">
+  <meta name="theme-color" content="#12100d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312100d'/%3E%3Cpath d='M6 15 16 7l10 8' fill='none' stroke='%23e9dcc7' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 15v10M16 13v12M21 15v10' stroke='%23e9dcc7' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    } }
+  </script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+
+<!-- ================= INTRO LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <svg class="loader-mark" viewBox="0 0 32 32"><path d="M5 15 16 6l11 9" /><path d="M11 15v11M16 13v13M21 15v11" /></svg>
+    <div class="loader-word"><span>TRII</span><b>HOMES</b></div>
+    <div class="loader-bar"><i></i></div>
+    <p class="loader-tag">Solid wood · Hand-finished</p>
+  </div>
+</div>
+
+<!-- custom cursor (desktop only) -->
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-label" id="cursorLabel"></span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Trii Homes home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 6l11 9" /><path d="M11 15v11M16 13v13M21 15v11" /></svg>
+    <span>TRII<b>HOMES</b></span>
+  </a>
+  <nav class="main-nav" id="mainNav">
+    <a href="#shop" data-filter="all"><span data-hover="Shop">Shop</span></a>
+    <a href="#shop" data-filter="Beds"><span data-hover="Beds">Beds</span></a>
+    <a href="#shop" data-filter="Side Tables"><span data-hover="Side Tables">Side Tables</span></a>
+    <a href="#shop" data-filter="Living"><span data-hover="Living">Living</span></a>
+    <a href="#homes"><span data-hover="Our Work">Our Work</span></a>
+    <a href="#enquire"><span data-hover="Contact">Contact</span></a>
+  </nav>
+  <a class="btn btn-sm btn-light header-cta" href="#enquire"><span>Book a visit</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-shade"></div>
+  <div class="hero-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="hero-content">
+    <p class="eyebrow hero-in">Trii Homes · Signature Bed</p>
+    <h1 class="hero-title" id="heroTitle">AARA</h1>
+    <p class="hero-sub hero-in">Solid wood. <em>Ready to assemble.</em><br>Built by you in 25 minutes. Made to last decades.</p>
+    <div class="hero-cta hero-in">
+      <a class="btn btn-light" href="#view360"><span>Explore in 360°</span><i class="arr">&rarr;</i></a>
+      <a class="btn btn-ghost-light" href="#shop"><span>Shop the collection</span></a>
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Sizes</dt><dd>Queen · King</dd></div>
+    <div><dt>Wood</dt><dd>Solid Sheesham</dd></div>
+    <div><dt>Assembly</dt><dd>~25 min · 1 tool</dd></div>
+  </dl>
+  <a class="scroll-cue" href="#why" aria-label="Scroll down"><span class="scroll-text">Scroll</span><span class="scroll-line"></span></a>
+</section>
+
+<!-- ================= STICKY SUB NAV ================= -->
+<nav class="sub-nav" id="subNav" aria-label="Product sections">
+  <div class="sub-nav-inner">
+    <span class="sub-nav-title"><i></i>Trii Homes</span>
+    <div class="sub-nav-links" id="subNavLinks">
+      <a href="#why">Why Trii</a>
+      <a href="#shop">Shop</a>
+      <a href="#view360">3D View</a>
+      <a href="#homes">Homes We Furnished</a>
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#specs">Specifications</a>
+    </div>
+    <a class="btn btn-sm btn-dark" href="#enquire"><span>Enquire</span></a>
+  </div>
+  <span class="progress" id="progress"></span>
+</nav>
+
+<!-- ================= WHY TRII (bento) ================= -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="why-head">
+      <div>
+        <p class="eyebrow dark"><span class="idx">01</span>Why Trii</p>
+        <h2 data-split>Solid wood, <em>flat-packed.</em> Built by you in minutes.</h2>
+      </div>
+      <div class="why-side reveal">
+        <p class="lead">Ready-to-assemble beds, side tables and living furniture in real Sheesham wood. It arrives in a box, goes together with one Allen key, and lasts the way furniture should.</p>
+        <a class="btn btn-dark" href="#shop"><span>Shop the collection</span><i class="arr">&rarr;</i></a>
+      </div>
+    </div>
+    <div class="bento" id="bento">
+      <article class="bento-card b-hero reveal">
+        <div class="shot b-img"><img id="whyImg" alt="Aara bed, assembled"></div>
+        <div class="b-over">
+          <span class="b-tag">Average assembly time</span>
+          <div class="b-big"><span data-count="25">0</span><small>min</small></div>
+          <p>Numbered parts, a picture-only guide and one Allen key. No carpenter needed.</p>
+        </div>
+      </article>
+      <article class="bento-card b-box reveal" style="--d:90ms">
+        <svg class="b-ico box-ico" viewBox="0 0 120 90" aria-hidden="true">
+          <rect class="pl p1" x="14" y="58" width="92" height="10" rx="2"/>
+          <rect class="pl p2" x="14" y="44" width="92" height="10" rx="2"/>
+          <rect class="pl p3" x="14" y="30" width="92" height="10" rx="2"/>
+          <path class="tape" d="M10 74h100"/>
+        </svg>
+        <h3>Ships flat. <em>Fits any lift.</em></h3>
+        <p>Two or three compact boxes, delivered free to your door.</p>
+      </article>
+      <article class="bento-card b-wood reveal" style="--d:180ms">
+        <div class="b-big"><span data-count="100">0</span><small>%</small></div>
+        <h3>Solid Sheesham</h3>
+        <p>No particle board. No MDF. Real wood you can feel.</p>
+      </article>
+      <article class="bento-card b-tools reveal" style="--d:120ms">
+        <svg class="b-ico key-ico" viewBox="0 0 120 90" aria-hidden="true"><path d="M30 20v42q0 10 10 10h50"/></svg>
+        <h3>One tool. <em>In the box.</em></h3>
+        <p>Pre-drilled cam-lock joints. No drill, no glue, no guessing.</p>
+      </article>
+      <article class="bento-card b-warranty reveal" style="--d:210ms">
+        <div class="b-big"><span data-count="10">0</span><small>yr</small></div>
+        <h3>Frame warranty</h3>
+        <p>Moving house? Take it apart and it packs flat again.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Ready to assemble</span><i>✦</i><span>Solid Sheesham</span><i>✦</i><span>Flat-packed</span><i>✦</i><span>25-minute build</span><i>✦</i><span>10-year warranty</span><i>✦</i>
+    <span>Ready to assemble</span><i>✦</i><span>Solid Sheesham</span><i>✦</i><span>Flat-packed</span><i>✦</i><span>25-minute build</span><i>✦</i><span>10-year warranty</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ================= SHOP ================= -->
+<section class="section shop" id="shop">
+  <div class="container">
+    <div class="shop-head">
+      <div class="section-head">
+        <p class="eyebrow dark"><span class="idx">02</span>Shop</p>
+        <h2 data-split>Pick a piece. <em>See every side.</em></h2>
+        <p class="reveal">Tap any piece for photos from every angle, sizes, assembly time and what comes in the box.</p>
+      </div>
+      <div class="chips reveal" id="shopChips" role="tablist" aria-label="Filter by category"></div>
+    </div>
+    <div class="shop-grid" id="shopGrid"></div>
+  </div>
+</section>
+
+<!-- ================= 360 SHOWROOM ================= -->
+<section class="section v360" id="view360">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow dark"><span class="idx">03</span>3D Showroom</p>
+      <h2 data-split>Our signature pieces, <em>in 3D.</em></h2>
+      <p class="reveal">Drag to turn them around. Every other piece has photos from every side: tap it in the shop.</p>
+    </div>
+    <div class="product-tabs reveal" id="productTabs" role="tablist"></div>
+  </div>
+  <div class="v360-stage" id="v360Stage">
+    <canvas id="studioCanvas" aria-label="Interactive 360 degree product view"></canvas>
+    <div class="seq-layer" id="seqLayer" hidden><img id="seqImg" alt="Product 360° photo" draggable="false"></div>
+    <div class="v360-label">
+      <span id="v360Category">Beds</span>
+      <strong id="v360Product">Aara Bed</strong>
+      <em id="v360Finish">Royal Walnut · Oat Linen</em>
+    </div>
+    <div class="v360-deg" aria-hidden="true"><span id="v360Deg">000</span>°</div>
+    <div class="v360-arrows">
+      <button class="round-btn" id="rotLeft" aria-label="Rotate left">&#8592;</button>
+      <button class="round-btn" id="rotRight" aria-label="Rotate right">&#8594;</button>
+    </div>
+    <div class="drag-hint" id="dragHint">
+      <svg viewBox="0 0 48 24" aria-hidden="true"><ellipse cx="24" cy="12" rx="21" ry="7"/><path d="M38 6l4 3-4 3" /></svg>
+      <span>Drag to rotate 360°</span>
+    </div>
+  </div>
+  <div class="container">
+    <div class="swatch-panel">
+      <div class="swatch-group" id="finishGroup">
+        <span class="swatch-label">Wood finish <b id="finishName">Royal Walnut</b></span>
+        <div class="swatches" id="finishSwatches"></div>
+      </div>
+      <div class="swatch-group" id="fabricGroup">
+        <span class="swatch-label">Fabric <b id="fabricName">Oat Linen</b></span>
+        <div class="swatches" id="fabricSwatches"></div>
+      </div>
+      <a class="btn btn-dark swatch-cta" href="#enquire" id="v360Enquire"><span>Enquire about this</span><i class="arr">&rarr;</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOMES WE'VE FURNISHED (ROOM 360) ================= -->
+<section class="section homes" id="homes">
+  <div class="container">
+    <div class="section-head light">
+      <p class="eyebrow"><span class="idx">04</span>Homes we've furnished</p>
+      <h2 data-split>Step inside <em>our customers' bedrooms.</em></h2>
+      <p class="reveal">Look around rooms we've delivered. Drag to look in any direction, and tap the glowing dots to see what's in the room.</p>
+    </div>
+    <div class="homes-layout">
+      <div class="room-stage rv-clip" id="roomStage">
+        <canvas id="roomCanvas" aria-label="Interactive 360 degree room view"></canvas>
+        <div class="hotspots" id="hotspots"></div>
+        <div class="room-badge"><span class="live-dot"></span>360° room view</div>
+        <div class="hs-card" id="hsCard" hidden>
+          <button class="hs-close" id="hsClose" aria-label="Close">&times;</button>
+          <strong id="hsTitle"></strong>
+          <p id="hsText"></p>
+          <button class="link-btn" id="hsView">View product &rarr;</button>
+        </div>
+        <div class="room-controls">
+          <button class="round-btn light" id="roomZoomOut" aria-label="Zoom out">&minus;</button>
+          <button class="round-btn light" id="roomZoomIn" aria-label="Zoom in">+</button>
+          <button class="round-btn light" id="roomAuto" aria-label="Pause auto-rotate" aria-pressed="true">&#10074;&#10074;</button>
+          <button class="round-btn light" id="roomFull" aria-label="Fullscreen">&#x26F6;</button>
+        </div>
+        <div class="drag-hint light" id="roomHint">
+          <svg viewBox="0 0 48 24" aria-hidden="true"><ellipse cx="24" cy="12" rx="21" ry="7"/><path d="M38 6l4 3-4 3" /></svg>
+          <span>Drag to look around</span>
+        </div>
+        <div class="room-caption" id="roomCaption"></div>
+        <div class="room-veil" id="roomVeil"></div>
+      </div>
+      <aside class="project-list" id="projectList" aria-label="Customer projects"></aside>
+    </div>
+    <div class="project-photos" id="projectPhotos" hidden></div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="section features" id="features">
+  <div class="container features-head">
+    <div class="section-head">
+      <p class="eyebrow dark"><span class="idx">05</span>Features</p>
+      <h2 data-split>Built properly. <em>Down to the bolts.</em></h2>
+    </div>
+    <div class="track-arrows reveal">
+      <button class="round-btn" id="fPrev" aria-label="Previous">&#8592;</button>
+      <button class="round-btn" id="fNext" aria-label="Next">&#8594;</button>
+    </div>
+  </div>
+  <div class="feature-track" id="featureTrack"></div>
+  <div class="container"><div class="track-bar"><i id="fBar"></i></div></div>
+</section>
+
+<!-- ================= HOW IT WORKS (sticky scroll story) ================= -->
+<section class="section craft" id="how">
+  <div class="container craft-grid">
+    <div class="craft-sticky">
+      <p class="eyebrow"><span class="idx">06</span>How it works</p>
+      <h2 data-split>From box <em>to bedroom.</em></h2>
+      <div class="craft-visual" id="craftVisual">
+        <div class="craft-counter">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" class="track"/><circle cx="60" cy="60" r="54" class="bar" id="craftRing"/></svg>
+          <span><b id="craftNum">01</b><small>/05</small></span>
+        </div>
+      </div>
+    </div>
+    <ol class="craft-steps" id="craftSteps"></ol>
+  </div>
+</section>
+
+<!-- ================= SPECS ================= -->
+<section class="section specs" id="specs">
+  <div class="container">
+    <div class="specs-top">
+      <div class="section-head">
+        <p class="eyebrow dark"><span class="idx">07</span>Specifications</p>
+        <h2 data-split>The <em>details.</em></h2>
+      </div>
+      <div class="seg reveal" id="variantTabs" role="tablist"></div>
+    </div>
+    <div class="spec-body reveal" id="specBody"></div>
+  </div>
+</section>
+
+<!-- ================= ENQUIRE ================= -->
+<section class="section enquire" id="enquire">
+  <div class="enquire-glow" aria-hidden="true"></div>
+  <div class="container enquire-grid">
+    <div>
+      <p class="eyebrow"><span class="idx">08</span>Enquire</p>
+      <h2 data-split>Let's furnish <em>your</em> room.</h2>
+      <p class="lead light reveal">Tell us what you're looking for. We'll send finishes, sizes and a price, or book a free visit to our workshop.</p>
+      <ul class="contact-list reveal" id="contactList"></ul>
+    </div>
+    <form class="enquiry-form reveal" id="enquiryForm" novalidate>
+      <div class="field"><input id="fName" name="name" required placeholder=" " autocomplete="name"><label for="fName">Your name</label></div>
+      <div class="field"><input id="fPhone" name="phone" required placeholder=" " inputmode="tel" autocomplete="tel"><label for="fPhone">Phone / WhatsApp</label></div>
+      <div class="field"><input id="fCity" name="city" placeholder=" " autocomplete="address-level2"><label for="fCity">City</label></div>
+      <div class="field"><select id="fProduct" name="product"></select><label for="fProduct" class="static">Interested in</label></div>
+      <div class="field"><textarea id="fMsg" name="message" rows="3" placeholder=" "></textarea><label for="fMsg">Size, finish, anything else</label></div>
+      <button class="btn btn-light btn-block" type="submit"><span>Send on WhatsApp</span><i class="arr">&rarr;</i></button>
+      <p class="form-note" id="formNote">We usually reply within a few hours.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 6l11 9" /><path d="M11 15v11M16 13v13M21 15v11" /></svg><span>TRII<b>HOMES</b></span></a>
+      <p>Ready-to-assemble solid wood beds, side tables and living furniture. Flat-packed and delivered free.</p>
+    </div>
+    <div><h4>Shop</h4><a href="#shop" data-filter="Beds">Beds</a><a href="#shop" data-filter="Side Tables">Side Tables</a><a href="#shop" data-filter="Living">Living</a></div>
+    <div><h4>Trii Homes</h4><a href="#homes">Our Work</a><a href="#how">How it works</a><a href="#enquire">Contact</a></div>
+  </div>
+  <div class="footer-word" aria-hidden="true">TRII HOMES</div>
+  <div class="container footer-base"><span>&copy; <span id="year"></span> Trii Homes. All rights reserved.</span><a href="#top" class="to-top">Back to top &uarr;</a></div>
+</footer>
+
+<!-- ================= PRODUCT POPUP (quick view) ================= -->
+<div class="qv" id="qv" hidden>
+  <div class="qv-backdrop" data-close></div>
+  <div class="qv-panel" id="qvPanel" role="dialog" aria-modal="true" aria-labelledby="qvName">
+    <div class="qv-grab" id="qvGrab" aria-hidden="true"><i></i></div>
+    <button class="qv-close" id="qvClose" aria-label="Close">&times;</button>
+    <div class="qv-body" id="qvBody">
+      <div class="qv-media">
+        <div class="qv-mode" id="qvMode" hidden>
+          <button data-mode="photos" aria-pressed="true">Photos</button>
+          <button data-mode="3d" aria-pressed="false">3D · 360°</button>
+        </div>
+        <div class="qv-track" id="qvTrack"></div>
+        <div class="qv-3d" id="qv3d" hidden>
+          <canvas id="qvCanvas" aria-label="Interactive 3D product view"></canvas>
+          <div class="drag-hint" id="qvHint"><svg viewBox="0 0 48 24" aria-hidden="true"><ellipse cx="24" cy="12" rx="21" ry="7"/><path d="M38 6l4 3-4 3" /></svg><span>Drag to rotate</span></div>
+        </div>
+        <button class="g-nav g-prev" id="qvPrev" aria-label="Previous photo">&#8592;</button>
+        <button class="g-nav g-next" id="qvNext" aria-label="Next photo">&#8594;</button>
+        <div class="qv-cap" id="qvCap"></div>
+        <div class="qv-thumbs" id="qvThumbs"></div>
+      </div>
+      <div class="qv-info">
+        <div class="qv-top">
+          <span class="card-cat" id="qvCat"></span>
+          <div class="qv-pn">
+            <button id="qvPrevP" aria-label="Previous product">&#8249;</button>
+            <span id="qvPos"></span>
+            <button id="qvNextP" aria-label="Next product">&#8250;</button>
+          </div>
+        </div>
+        <h3 class="qv-name" id="qvName"></h3>
+        <div class="qv-price" id="qvPrice"></div>
+        <p class="qv-desc" id="qvDesc"></p>
+        <div class="qv-opt" id="qvSizes"></div>
+        <div class="qv-opt" id="qvFinishes"></div>
+        <div class="qv-facts" id="qvFacts"></div>
+        <div class="qv-acc" id="qvAcc"></div>
+        <div class="qv-related"><h4>Complete the look</h4><div class="qv-rel" id="qvRelated"></div></div>
+        <div class="qv-cta">
+          <a class="btn btn-dark" id="qvWa" target="_blank" rel="noopener"><span>Enquire on WhatsApp</span><i class="arr">&rarr;</i></a>
+          <button class="round-btn" id="qvShare" aria-label="Share this product"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <img id="lbImg" alt="">
+</div>
+
+<noscript><style>.loader{display:none}</style><p style="padding:2rem;text-align:center">Please enable JavaScript to view the 3D showroom.</p></noscript>
+<script>
+  /* safety net: never leave the loader on screen if scripts fail to load */
+  setTimeout(function () { var h = document.documentElement; if (h.classList.contains('is-loading')) { h.classList.remove('is-loading'); document.body.classList.add('ready'); var l = document.getElementById('loader'); if (l) l.classList.add('out'); } }, 7000);
+</script>
+</body>
+</html>
